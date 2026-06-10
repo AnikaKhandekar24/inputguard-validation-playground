@@ -1,4 +1,5 @@
 import "./globals.css";
+import "./hero-fix.css";
 
 export const metadata = {
   title: "InputGuard - Input Validation Playground",
@@ -8,4 +9,3 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return <html lang="en"><body>{children}</body></html>;
 }
-
